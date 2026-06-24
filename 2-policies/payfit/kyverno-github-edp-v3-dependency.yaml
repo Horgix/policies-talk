@@ -1,0 +1,15 @@
+apiVersion: json.kyverno.io/v1alpha1
+kind: ValidatingPolicy
+metadata:
+  name: github
+spec:
+  rules:
+    - name: edp-dependency
+      identifier: repoName
+      assert:
+        all:
+          - message: "Should depend on EDPv3 but depend on {{ edpDependencies[0].versionInfo }}"
+            check:
+              ~.edpDependencies:
+                #(regex_match("?*",versionInfo)): true
+                (wildcard('3.?*.?*',versionInfo)): true
