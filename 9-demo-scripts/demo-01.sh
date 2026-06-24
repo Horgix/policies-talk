@@ -50,7 +50,7 @@ simple_comment "Exceptions? Who said exceptions?"
 
 showcode "What about consciously ignoring some failures?" yaml "4-exceptions/office-cooling.yaml"
 
-KYVERNO_SKIPS_INTERMEDIATE_FILE=./3-results/kyverno_office-cooling_skips.json
+KYVERNO_SKIPS_INTERMEDIATE_FILE=./3-results/kyverno_office-cooling_results_skips.json
 
 cmd "Mapping our skips to something usable" "yq -o json 4-exceptions/office-cooling.yaml \
 | jq '.exceptions[] | .resource as \$r | .rules[] | \"\\(\$r)/\\(.)\"' \
