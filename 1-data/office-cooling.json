@@ -1,0 +1,26 @@
+[
+  {
+    "name": "openspace-engineering",
+    "current_ac_target_temperature_in_celsius": 26,
+    "external_temperature_celsius": 34,
+    "external_temperature_source": "Météo France — Rennes"
+  },
+  {
+    "name": "openspace-marketing",
+    "current_ac_target_temperature_in_celsius": 20,
+    "external_temperature_celsius": 34,
+    "external_temperature_source": "Météo France — Rennes"
+  },
+  {
+    "name": "meeting-room-orga-breizhcamp",
+    "current_ac_target_temperature_in_celsius": 28,
+    "external_temperature_celsius": 34,
+    "external_temperature_source": "Météo France — Rennes"
+  },
+  {
+    "name": "server-room",
+    "current_ac_target_temperature_in_celsius": 19,
+    "external_temperature_celsius": 34,
+    "external_temperature_source": "Météo France — Rennes"
+  }
+]
