@@ -14,4 +14,13 @@ The two engines demonstrated are [Kyverno JSON](https://kyverno.github.io/kyvern
 ### Requirements
 
 - A Kubernetes cluster (`kind` is nice if you want to run locally!)
+- TODO Policy reporter ui
 - The `kyverno` CLI - version `1.17.1` was used for this talk
+
+```sh
+helm repo add policy-reporter https://kyverno.github.io/policy-reporter 
+helm repo update
+helm install policy-reporter policy-reporter/policy-reporter --create-namespace -n policy-reporter --values policy-report-values.yaml
+# Access the UI
+kubectl port-forward service/policy-reporter-ui 8080:8080 -n policy-reporter
+```
